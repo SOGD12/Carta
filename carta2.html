@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>K+S — Poema</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="responsive.css">
+<style>
+  .back-arrow{
+    position:fixed;top:30px;left:30px;
+    width:52px;height:52px;border-radius:50%;
+    background:#e74c3c;color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 16px rgba(231,76,60,.4);
+    text-decoration:none;z-index:999;
+    transition:background .2s ease,transform .2s ease
+  }
+  .back-arrow:hover{background:#c0392b;transform:translateY(-3px)}
+  .back-arrow:active{transform:translateY(0)}
+  @media(max-width:620px){
+    .back-arrow{width:46px;height:46px;top:20px;left:20px}
+  }
+  @media(max-width:380px){
+    .back-arrow{width:42px;height:42px;top:16px;left:16px}
+  }
+</style>
+</head>
+<body>
+<a href="index.html" class="back-arrow">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="15 18 9 12 15 6"></polyline>
+  </svg>
+</a>
+<div class="layout">
+<div class="card" id="carta" onclick="this.classList.toggle('open')">
+  <div class="env-body"></div>
+  <div class="env-lining"></div>
+  <div class="letter">
+    <div class="poem-wrap">
+      <div class="poem-title"><span>Querida Karol</span></div>
+      <div class="poem-body">
+        <p class="placeholder">Amor, amor, ¿cómo estás?
+Perdón por sonar agitado,
+no podía parar de pensarte,
+así que vine a buscarte.
+Me he sentido muy feliz
+y te lo quería decir.
+Amor, amor, ¿cómo estás?
+Perdón por sonar tan agitado,
+vi algo que me recordó a ti
+y decidí llevártelo a casa,
+para que lo lleves contigo.
+Amor, amor, ¿cómo estás?
+Esta vez no estoy agitado,
+pero hay algo que quería decirte,
+quería recordarte
+que te extraño y te amo demasiado.
+Haces que el amor sea único,
+me siento único
+y te siento única en este mundo.
+Ya no necesito a nadie más:
+contigo lo tengo todo.
+Y amor, amor...
+te amo y te seguiré amando
+        </p>
+        <p class="placeholder" style="margin-top:1em">···</p>
+      </div>
+    </div>
+  </div>
+  <div class="flap">
+    <div class="flap-half left"></div>
+    <div class="flap-half right"></div>
+    <div class="flap-deco"></div>
+    <div class="flap-deco flap-deco-2"></div>
+    <div class="flap-address">
+      <span>Para ti</span>
+      <span class="flap-address-line"></span>
+      <span style="font-size:12px;color:#c0a898">con todo mi corazón</span>
+    </div>
+  </div>
+  <div class="stamp">♡</div>
+  <div class="seal">✧</div>
+  <div class="hint">— toca para abrir —</div>
+</div>
+<div class="sender-info">
+</div>
+</div>
+<a href="#carta" class="scroll-arrow" id="scrollArrow">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</a>
+<script>
+(function(){
+  var arrow = document.getElementById('scrollArrow');
+  var card = document.querySelector('.card');
+  window.addEventListener('scroll', function(){
+    var cardBottom = card.getBoundingClientRect().bottom;
+    if(cardBottom < window.innerHeight * 0.3){
+      arrow.classList.add('visible');
+    } else {
+      arrow.classList.remove('visible');
+    }
+  });
+})();
+</script>
+</body>
+</html>

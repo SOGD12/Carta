@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>K+S</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+<div class="layout">
+<div class="card" id="carta" onclick="this.classList.toggle('open')">
+  <div class="env-body"></div>
+  <div class="env-lining"></div>
+  <div class="letter">
+    <div class="poem-wrap">
+      <div class="poem-title"><span>Querida Karol</span></div>
+      <div class="poem-body">
+        <p class="placeholder">Gracias por tu amor inconmensurable, Que me brindas todo el tiempo. Quiero dedicarte un mensaje, Un mensaje para ti Y un amor sempiterno que 
+Me es díficil explicarlo, 
+Te amo, como amas tu la música, 
+Te extraño, tanto que mi cama se siente vacía 
+Cuando no estás tú, 
+Te pienso, que en mis pensamientos esta 
+Tu voz está presente, mi consejera, 
+Y gracias, por esta linda vida 
+Que estoy viviendo y gozando al máximo. 
+Contigo no me hace falta nada, 
+Se que ambos no nos necesitamos, 
+Pero vamos a estar juntos en los momentos 
+Altos y bajos, 
+Y compartir todas estas dichas y no dichas, 
+Ya que estamos juntos en eso Karol, 
+Estoy contigo y estaré contigo, 
+Te amo mi flaca, 
+Eres la estrella que más brilla en mi cielo.
+        </p>
+        <p class="placeholder" style="margin-top:1em">···</p>
+      </div>
+    </div>
+  </div>
+  <div class="flap">
+    <div class="flap-half left"></div>
+    <div class="flap-half right"></div>
+    <div class="flap-deco"></div>
+    <div class="flap-deco flap-deco-2"></div>
+    <div class="flap-address">
+      <span>Para ti</span>
+      <span class="flap-address-line"></span>
+      <span style="font-size:12px;color:#c0a898">con todo mi cariño</span>
+    </div>
+  </div>
+  <div class="stamp">♡</div>
+  <div class="seal">✧</div>
+  <div class="hint">— toca para abrir —</div>
+</div>
+<div class="sender-info">
+  <div class="sender-field">
+    <span class="sender-label">De:</span>
+    <div class="sender-line"></div>
+    <span class="sender-value">Santiago Osorio</span>
+  </div>
+  <div class="sender-field">
+    <span class="sender-label">Para:</span>
+    <div class="sender-line"></div>
+    <span class="sender-value">Karol Perez</span>
+  </div>
+</div>
+</div>
+<a href="carta2.html" class="next-link" id="nextLink">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="6 9 12 15 18 9"></polyline>
+  </svg>
+</a>
+<a href="#carta" class="scroll-arrow" id="scrollArrow">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</a>
+<script>
+(function(){
+  var arrow = document.getElementById('scrollArrow');
+  var nextLink = document.getElementById('nextLink');
+  var card = document.querySelector('.card');
+  window.addEventListener('scroll', function(){
+    var cardBottom = card.getBoundingClientRect().bottom;
+    if(cardBottom < window.innerHeight * 0.3){
+      arrow.classList.add('visible');
+    } else {
+      arrow.classList.remove('visible');
+    }
+  });
+  var observer = new MutationObserver(function(){
+    if(card.classList.contains('open')){
+      nextLink.classList.add('visible');
+    } else {
+      nextLink.classList.remove('visible');
+    }
+  });
+  observer.observe(card, {attributes:true, attributeFilter:['class']});
+})();
+</script>
+</body>
+</html>

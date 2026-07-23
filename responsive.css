@@ -1,0 +1,85 @@
+/* ===== TABLETS ===== */
+@media(max-width:1024px){
+  .layout{gap:40px}
+  .sender-info{gap:30px}
+  .sender-line{width:150px}
+}
+
+/* ===== MÓVIL LANDSCAPE / TABLETS PEQUEÑAS ===== */
+@media(max-width:900px){
+  .layout{
+    flex-direction:column;gap:30px
+  }
+  .sender-info{text-align:center}
+  .sender-field{align-items:center}
+  .sender-line{width:140px}
+}
+
+/* ===== MÓVIL ===== */
+@media(max-width:620px){
+  body{padding:16px}
+
+  .card{width:92vw;min-height:75vw}
+
+  .letter{padding:36px 24px}
+
+  .poem-title{font-size:20px}
+  .poem-body{font-size:17px;line-height:1.8}
+
+  .seal{width:52px;height:52px;font-size:22px}
+
+  .hint{font-size:12px;bottom:16px}
+
+  .stamp{width:40px;height:50px;top:16px;right:16px;font-size:18px}
+
+  .sender-info{gap:24px}
+  .sender-label{font-size:13px;letter-spacing:2px}
+  .sender-value{font-size:13px}
+  .sender-line{width:120px}
+
+  .scroll-arrow{width:46px;height:46px;bottom:20px;right:20px}
+
+  .next-link{margin-top:24px}
+  .next-link,.next-link a{width:46px;height:46px}
+}
+
+/* ===== MÓVIL PEQUEÑO ===== */
+@media(max-width:380px){
+  body{padding:12px}
+
+  .card{min-height:80vw}
+
+  .letter{padding:28px 18px}
+
+  .poem-wrap{padding:6px 12px}
+  .poem-title{font-size:18px;margin-bottom:12px}
+  .poem-body{font-size:15px;line-height:1.7}
+  .placeholder{font-size:14px}
+
+  .env-lining{inset:3px}
+
+  .seal{width:44px;height:44px;font-size:18px}
+  .stamp{width:34px;height:44px;font-size:16px;top:12px;right:12px}
+
+  .hint{font-size:11px;bottom:12px}
+
+  .sender-info{gap:20px}
+  .sender-label{font-size:12px;letter-spacing:2px}
+  .sender-value{font-size:12px}
+  .sender-line{width:100px}
+
+  .scroll-arrow{width:42px;height:42px;bottom:16px;right:16px}
+
+  .next-link{margin-top:20px}
+  .next-link,.next-link a{width:42px;height:42px}
+}
+
+/* ===== ALTURA BAJA (LANDSCAPE MÓVIL) ===== */
+@media(max-height:500px) and (orientation:landscape){
+  body{padding:8px}
+  .card{min-height:80vh}
+  .poem-title{font-size:18px;margin-bottom:10px}
+  .poem-body{font-size:16px}
+  .seal{width:44px;height:44px;font-size:18px}
+  .hint{bottom:10px;font-size:11px}
+}
