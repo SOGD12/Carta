@@ -12,10 +12,14 @@ body{
 
 .card{
   position:relative;width:580px;min-height:520px;height:auto;cursor:pointer;
-  transition:transform .35s ease;user-select:none;
+  transform:scale(0.7);opacity:0.9;
+  transition:transform .7s cubic-bezier(.34,1.56,.64,1),opacity .6s ease;
+  user-select:none;
   -webkit-tap-highlight-color:transparent
 }
-.card:hover{transform:scale(1.015)}
+.card:hover{transform:scale(0.74);opacity:0.95}
+.card.open{transform:scale(1);opacity:1}
+.card.open:hover{transform:scale(1)}
 
 .env-body{
   position:absolute;inset:0;

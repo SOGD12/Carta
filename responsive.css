@@ -17,37 +17,33 @@
 
 /* ===== MÓVIL ===== */
 @media(max-width:620px){
-  body{padding:16px}
+  body{padding:16px;display:flex;align-items:center;justify-content:center}
 
-  .card{width:92vw;min-height:75vw}
+  .layout{width:100%;align-items:center;justify-content:center;flex-direction:column}
 
-  .letter{padding:36px 24px}
+  .card{width:200px;height:200px;max-height:200px;overflow:hidden;border-radius:14px;
+    transform:none;opacity:1;
+    transition:width .7s cubic-bezier(.34,1.56,.64,1),
+               height .7s cubic-bezier(.34,1.56,.64,1),
+               max-height .7s cubic-bezier(.34,1.56,.64,1),
+               border-radius .5s ease,
+               opacity .6s ease}
+  .card:hover{transform:none;opacity:1}
+  .card.open{width:92vw;height:auto;max-height:2000px}
+  .card.open:hover{transform:none}
 
-  .poem-title{font-size:20px}
-  .poem-body{font-size:17px;line-height:1.8}
-
-  .seal{width:52px;height:52px;font-size:22px}
-
-  .hint{font-size:12px;bottom:16px}
-
-  .stamp{width:40px;height:50px;top:16px;right:16px;font-size:18px}
-
-  .sender-info{gap:24px}
-  .sender-label{font-size:13px;letter-spacing:2px}
-  .sender-value{font-size:13px}
+  .sender-info{text-align:center;gap:20px;margin-top:16px}
+  .sender-field{align-items:center}
   .sender-line{width:120px}
-
-  .scroll-arrow{width:46px;height:46px;bottom:20px;right:20px}
-
-  .next-link{margin-top:24px}
-  .next-link,.next-link a{width:46px;height:46px}
 }
 
 /* ===== MÓVIL PEQUEÑO ===== */
 @media(max-width:380px){
   body{padding:12px}
 
-  .card{min-height:80vw}
+  .card{width:170px;height:170px;max-height:170px}
+
+  .card.open{width:96vw;height:auto;max-height:2000px}
 
   .letter{padding:28px 18px}
 
@@ -63,8 +59,8 @@
 
   .hint{font-size:11px;bottom:12px}
 
-  .sender-info{gap:20px}
-  .sender-label{font-size:12px;letter-spacing:2px}
+  .sender-info{gap:16px;margin-top:14px}
+  .sender-label{font-size:11px;letter-spacing:2px}
   .sender-value{font-size:12px}
   .sender-line{width:100px}
 
